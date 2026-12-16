@@ -1,0 +1,19 @@
+# iMe の設定の見本。iMe.toml という名前に変えて iMe.exe と同じフォルダに置く。
+# 書かなかった項目は下の値になる。
+# 変更は iMe.exe を起動し直すと反映される。
+
+always_show = false        # true: 常時表示 / false: 切替時のみ表示
+hide_delay_ms = 800        # 切替時のみ表示の場合、消えるまでの時間(ms)
+pos_follow_ms = 100        # 常時表示の場合、位置追従の間隔(ms)
+poll_interval = 0.05       # IME状態チェック間隔(秒)
+font_size = 14
+pad_x = 12                 # 箱の左右余白(96dpi基準のpx)
+pad_y = 4                  # 箱の上下余白(96dpi基準のpx)
+offset_x = 4               # キャレットからのX方向オフセット
+offset_y = 8               # キャレットからのY方向オフセット
+color_ja = "#2563EB"       # 日本語モードの色
+color_en = "#444444"       # 英語モードの色
+opacity = 0.9
+show_on_app_switch = true  # true: アプリ切替時もIME変化を表示 / false: 同一アプリ内の切替のみ
+show_on_focus = true       # true: テキスト入力欄にフォーカス時に表示 / false: IME切替時のみ
+show_on_ctrl = false       # true: Ctrlキーだけを押して離したときに今の状態を表示
